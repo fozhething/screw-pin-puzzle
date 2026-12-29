@@ -13,6 +13,9 @@ native
 #//////////////////////////
 node_modules/
 
+# Local packaging credentials
+/tools/package-private-keys/
+
 #//////////////////////////
 # VSCode
 #//////////////////////////
